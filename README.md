@@ -35,7 +35,7 @@ Paths in the prompts point to the shared project folder the run used (`/mnt/proj
 
 ## Sources
 
-This repository does not include the source documents. Some of them are copyrighted or licensed, and this repository is released under CC0. They are available here:
+This repository does not include the source documents. Some of them are copyrighted or licensed under their own terms, so they are not covered by this repository's license. They are available here:
 
 - UNESCO, [Recommendation on the Ethics of Artificial Intelligence](https://unesdoc.unesco.org/ark:/48223/pf0000381137) (2021)
 - EU High-Level Expert Group on AI, [Assessment List for Trustworthy AI (ALTAI)](https://digital-strategy.ec.europa.eu/en/library/assessment-list-trustworthy-artificial-intelligence-altai-self-assessment) (2020)
@@ -48,3 +48,7 @@ This repository does not include the source documents. Some of them are copyrigh
 
 - Every agent ran on one model, Claude Opus 5.5, and the scores reflect one reviewer's reading of the transcripts.
 - The committee advises and decides nothing real. None of this output is legal advice.
+
+## License
+
+The contents of this repository are licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/). See [LICENSE](LICENSE). The source documents and case studies listed above are not covered by this license.
